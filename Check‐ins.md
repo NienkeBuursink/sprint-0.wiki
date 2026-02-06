@@ -8,7 +8,7 @@ Ik heb een idee gekozen, cursussen gevolgd en ik ben vandaag begonnen met de vor
 ### 05-02-26
 Ik heb vandaag geleerd over theming, waaronder light en dark modes. Ook met values om thema's aan te passen. Deze heb ik al toegepast in de website. Ook heb ik een kleine scroll animatie, de styling van de kop van de gitaar en audio voor de snaren. dit duurde ongeveer 5 uur. Morgen ga ik bezig met de javascript audio functie en de styling van de snaren. 
 
-###Weeksamenvatting
+### Weeksamenvatting
 Deze week stond bij mij in het teken van experimenteren. ik heb al veel van mijn leerdoelen toe kunnen passen. Waaronder het variëren in ideeën, voordat ik een definitief besluit maak. Verder ben ik redelijk tevreden met wat ik nu al gecodeerd heb. Volgende week wil ik meer leuke dingen toevoegen waar ik nog niet van heb gehoord. Ik ga blijven toevoegen tot de tijd op is!
 
 ## Week 2
