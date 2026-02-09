@@ -14,4 +14,4 @@ Deze week stond bij mij in het teken van experimenteren. ik heb al veel van mijn
 ## Week 2
 
 ### 09-02-26
-Ik heb de API aan de website toegevoegd. Nu kan je op radiobuttons klikken om de favoriete kleuren van onze klasgenoten op de gitaar te plakken. Dit duurde ongeveer 2.5 uur. morgen wil ik stickers kunnen plakken op de gitaar met view transitions.
+Ik heb de API aan de website toegevoegd. Nu kan je op radiobuttons klikken om de favoriete kleuren van onze klasgenoten op de gitaar te plakken. Dit duurde ongeveer 3 uur. morgen wil ik stickers kunnen plakken op de gitaar met view transitions.
