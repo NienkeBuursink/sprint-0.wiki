@@ -18,3 +18,6 @@ Ik heb de API aan de website toegevoegd. Nu kan je op radiobuttons klikken om de
 
 ### 10-02-26
 Ik heb de kleurknoppen van de klasgenoten gerandomised. ook heb ik stickers toegevoegd zodat je die op de gitaar kan plakken. Deze omschrijven mij en mijn leerdoelen. Dit heeft ongeveer 5 uur geduurd. Ik heb geleerd hoe je een view transition maakt, en dat rotates van de parent element hier veel invloed op hebben. Morgen wil ik de sticker functie aanpassen, waardoor deze niet 'blinken' als ze uit de gitaar vallen. En de placement van de stickers fixen, want nu zijn de stickers meer geneigd om naar rechts te gaan.
+
+### 11-02-26
+Ik heb de snaren van divs veranderd naar buttons met aria-labels, zodat het toegankelijk is voor mensen die de screenreader gebruiken.
