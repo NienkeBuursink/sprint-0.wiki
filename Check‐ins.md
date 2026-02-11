@@ -26,5 +26,16 @@ We hebben vanochtend een check gedaan of de code semantisch was. Ik had al redel
 Ik merk dat ik nog erg veel moeite met het rooster heb. Ik raak snel overprikkeld van deze lange dagen, en heb dan niet de tijd om goed bij te komen, aangezien de volgende dag weer hetzelfde is qua tijden. Dat maakt dat ik na school en in het weekend thuis niets meer kan doen, wat erg balen is. Ik hoop hier volgend blok een wat betere balans in te vinden waar mogelijk.
 Ik ben uiteindelijk tevreden over mijn code. Aan het einde van de sprint had ik wel het gevoel dat mijn progressie een beetje stagneerde, ik heb namelijk heel lang gedaan over de stickers. Cyd vertelde mij dat wat ik wilde doen niet mogelijk was. Daarom heb ik veel gedaan aan de code van de positionering van de stickers, om vervolgens weer de helft te verwijderen, omdat dit toch makkelijker kon. En dan was dat me eindelijk gelukt, stuurt Cyd toch een oplossing door! Alles verwijderen dus 😭. Dat demotiveert me dan wel erg. Wel gelukt gelukkig! De laatste dag ben ik ook veel om hulp gevraagd, dat vind ik wel erg leuk. Misschien dat ik daar een volgend leerdoel van wil maken, om hier toch wat meer mee te doen.
 
+## Bronvermelding
+* Ali. (2014, 10 december). How to randomize (shuffle) a JavaScript array? Stack Overflow. https://stackoverflow.com/questions/2450954/how-to-randomize-shuffle-a-javascript-array
+* Change SVG color using CSS filter. (z.d.). http://change-svg-color.vercel.app/
+* Coyier, C. (2024, 22 april). The Shapes of CSS | CSS-Tricks. CSS-Tricks. https://css-tricks.com/the-shapes-of-css/
+* Font awesome. (z.d.). Font Awesome. https://fontawesome.com/
+* Using multiple backgrounds - CSS | MDN. (2026, 10 januari). https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Backgrounds_and_borders/Using_multiple_backgrounds
+* Retro Gaming font | Dafont.com. (z.d.). https://www.dafont.com/retrogaming.font
+* Roboto Font | Dafont.com. (z.d.). https://www.dafont.com/roboto.font
+* Stumpel, C. (z.d.). Cursus View Transitions.
+* Valkhof, K. (z.d.). Weekly Nerd 1. The Rule Of Least Power.
+* Vinod, G. (z.d.). CSS Border-radius. CodePen. https://codepen.io/GodtiVinod/pen/KKKWPxy
 
 
