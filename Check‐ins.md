@@ -21,3 +21,9 @@ Ik heb de kleurknoppen van de klasgenoten gerandomised. ook heb ik stickers toeg
 
 ### 11-02-26
 We hebben vanochtend een check gedaan of de code semantisch was. Ik had al redelijk veel goed, alleen had ik de naamgeving van de IDs in het Nederlands i.p.v. het Engels, semicolons in de JS en ttf fonts. Ik heb ervoor gekozen om dit voor nu niet meer aan te passen. Mijn prioriteiten lagen op andere plekken voor deze laatste dag. Ik heb de snaren van divs veranderd naar buttons met aria-labels, zodat het toegankelijk is voor mensen die de screenreader gebruiken. De rest van de divs heb ik verwijderd en aangepast naar individuele HTML elementen. De scroll-animation is aangepast, zodat deze eindigt met een rotate 0deg. Daarom worden de stickers nu wel op de goede plek geplakt. Nu vielen ze wel nog buiten de overflow:hidden van de klankkast. Cyd had me gisteren verteld dat dit kon met een if-else statement (commit 10-02-26), maar dit plaatste de stickers die buiten de klankkast vielen, precies op de grens van waar ze nog wel mochten. Dat vond ik niet ideaal, dus ik heb de code zo aangepast dat er eerst minimale en maximale X en Y wordt bepaald, en dat de stickers daarna daarin worden gerandomised.
+
+### Weeksamenvatting
+Ik ben uiteindelijk tevreden over mijn code. Aan het einde van de sprint had ik wel het gevoel dat mijn progressie een beetje stagneerde, ik heb namelijk heel lang gedaan over de stickers. Cyd vertelde mij dat wat ik wilde doen niet mogelijk was. Daarom heb ik veel gedaan aan de code van de positionering van de stickers, om vervolgens weer de helft te verwijderen, omdat dit toch makkelijker kon. En dan was dat me eindelijk gelukt, stuurt Cyd toch een oplossing door! Alles verwijderen dus 😭. Dat demotiveert me dan wel erg. De laatste dag ben ik ook veel om hulp gevraagd, dat vind ik wel erg leuk. Misschien dat ik daar een volgend leerdoel van wil maken, om hier toch wat meer mee te doen.
+
+
+
